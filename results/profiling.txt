@@ -1,0 +1,28 @@
+         290819 function calls in 0.070 seconds
+
+   Ordered by: cumulative time
+   List reduced from 111 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.070    0.070 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\pipeline.py:214(decompose_and_solve)
+        1    0.000    0.000    0.062    0.062 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\pipeline.py:174(gtsp_solve)
+        1    0.000    0.000    0.056    0.056 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\gtsp.py:394(gtsp_heuristic)
+       16    0.007    0.000    0.056    0.003 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\gtsp.py:341(_local_search)
+    14368    0.006    0.000    0.041    0.000 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\gtsp.py:74(cycle_cost)
+    14369    0.016    0.000    0.034    0.000 {built-in method builtins.sum}
+   201152    0.018    0.000    0.018    0.000 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\gtsp.py:76(<genexpr>)
+       46    0.000    0.000    0.008    0.000 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\gtsp.py:336(_best_reopt)
+       46    0.006    0.000    0.008    0.000 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\gtsp.py:287(reopt_options)
+        1    0.000    0.000    0.007    0.007 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\pipeline.py:110(compute_metrics)
+        1    0.002    0.002    0.007    0.007 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\metrics.py:53(rasterize_coverage)
+        1    0.000    0.000    0.005    0.005 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\coverage.py:253(generate_all_options)
+       13    0.000    0.000    0.005    0.000 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\coverage.py:204(generate_options)
+       56    0.000    0.000    0.004    0.000 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\coverage.py:145(make_option)
+       56    0.001    0.000    0.004    0.000 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\coverage.py:103(lawnmower_single_direction)
+      143    0.001    0.000    0.003    0.000 C:\Users\datle\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\lib\_function_base_impl.py:5050(meshgrid)
+      438    0.001    0.000    0.003    0.000 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\coverage.py:69(_horizontal_intervals)
+      143    0.000    0.000    0.002    0.000 C:\Users\datle\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\lib\_stride_tricks_impl.py:514(broadcast_arrays)
+      493    0.001    0.000    0.002    0.000 C:\Users\datle\Downloads\Code\Boustrophedon-decomposition-CCPP-GTSP\src\bccpp\geometry.py:158(vertical_intervals)
+      286    0.001    0.000    0.001    0.000 C:\Users\datle\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\lib\_stride_tricks_impl.py:373(_broadcast_to)
+
+

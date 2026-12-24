@@ -1,0 +1,5 @@
+mode,length_median,length_iqr,turns_median,turns_iqr,coverage_mean,time_median_ms
+single,5426.91,586.42,157.0,69.25,0.99921,6.913
+orthogonal,4800.0,402.59,50.0,23.5,0.99794,14.075
+caliper,4795.39,415.21,50.0,23.5,0.99808,13.361
+full,4800.0,410.37,50.0,23.5,0.99794,13.591

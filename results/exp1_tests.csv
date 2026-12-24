@@ -1,0 +1,4 @@
+compare,n,length_W,length_p,mean_saving_pct,wins_length,turns_W,turns_p
+gtsp-heuristic vs tsp-fixed,30,0,0.0,9.567,30,0,1e-05
+tsp-reopt vs tsp-fixed,30,0,0.0,6.19,30,0,1e-05
+gtsp-heuristic vs tsp-reopt,30,0,0.0,3.599,29,87.5,0.52565

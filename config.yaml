@@ -1,0 +1,30 @@
+﻿# Cấu hình mặc định của thí nghiệm (khớp scripts/run_experiments.py).
+experiment:
+  swath: 8.0                 # độ rộng vệt phủ (đơn vị toạ độ)
+  benchmark:
+    n_instances: 30
+    base_seed: 1000
+    n_outer_range: [16, 40]
+    n_holes_range: [1, 3]
+    hole_vertices: 8
+  gtsp:
+    candidate_mode: full     # single | orthogonal | caliper | full
+    heuristic:
+      starts: multi          # multi | single
+      max_rounds: 60
+    lns:
+      runs: 30
+      time_limit_s: 0.15
+    aco:
+      runs: 30
+      n_iter: 30
+      n_ants: 12
+  optimality_gap:
+    max_cells: 8
+    max_nodes: 48
+  scaling:
+    n_outer_list: [8, 12, 16, 24, 32, 48, 64, 96, 128, 160, 192, 256]
+    n_holes: 2
+  statistics:
+    test: wilcoxon_signed_rank
+    alpha: 0.05

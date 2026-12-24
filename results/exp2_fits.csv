@@ -1,0 +1,3 @@
+quantity,slope_exponent,intercept
+t_decomp ~ n^a,1.088,-5.045
+t_solve ~ cells^a,3.004,
